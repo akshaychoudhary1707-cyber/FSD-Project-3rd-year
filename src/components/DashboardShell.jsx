@@ -3,6 +3,7 @@ import { CheckCircle2, Menu, ShieldCheck, X } from 'lucide-react'
 import { useTransport } from '../context/useTransport'
 import AllocationHub from './AllocationHub'
 import FleetManagement from './FleetManagement'
+import Footer from './Footer'
 import LiveTracking from './LiveTracking'
 import NewRequestModal from './NewRequestModal'
 import OverviewDashboard from './OverviewDashboard'
@@ -66,11 +67,11 @@ export default function DashboardShell() {
             >
               <Menu className="h-5 w-5" />
             </button>
-            <div>
-              <p className="text-xs text-slate-400 uppercase tracking-wider font-semibold">
-                LogiFlow Enterprise Portal
+            <div className="min-w-0">
+              <p className="text-xs text-slate-400 uppercase tracking-wider font-semibold truncate">
+                LogiFlow Enterprise Portal • <span className="text-[#14B8A6]">ABESEC Ghaziabad</span>
               </p>
-              <h1 className="text-sm sm:text-base font-bold text-white">
+              <h1 className="text-sm sm:text-base font-bold text-white truncate">
                 {VIEW_TITLES[activeTab] || 'Dashboard Overview'}
               </h1>
             </div>
@@ -90,6 +91,8 @@ export default function DashboardShell() {
         <main className="flex-1 p-4 sm:p-6 lg:p-8 max-w-[1600px] w-full mx-auto">
           {renderContent()}
         </main>
+
+        <Footer />
       </div>
 
       <NewRequestModal
