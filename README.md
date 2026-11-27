@@ -1,16 +1,78 @@
-# React + Vite
+# LogiFlow Transport Allocation System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Live Project
+**Deployed Application:** https://transport-allocation-itzn.onrender.com/
 
-Currently, two official plugins are available:
+## Project Overview
+LogiFlow Transport Allocation System is a frontend web application designed to simplify transport and vehicle allocation management. It provides a centralized dashboard to manage fleet vehicles, routes, transport requests, allocation activities, simulated vehicle tracking, and reports.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Dashboard overview with fleet and allocation statistics
+- Fleet and vehicle management
+- Route and schedule management
+- Transport request creation
+- Manual and automatic vehicle allocation
+- Simulated live vehicle tracking
+- Reports and analytics
+- CSV report export
+- Demo login functionality
 
-## React Compiler
+## Technology Stack
+- React.js
+- JavaScript
+- Vite
+- Tailwind CSS
+- React Context API
+- Lucide React
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Demo Login Credentials
 
-## Expanding the ESLint configuration
+### Admin
+| Field | Credentials |
+|---|---|
+| Username | `admin` |
+| Password | `1234` |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Student
+Student login credentials are not currently configured in this frontend version.
+
+### Other User Roles
+The current version provides a demonstration login. Separate login credentials and role-based authentication for other user roles are not implemented.
+
+## How to Run Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone YOUR_GITHUB_REPOSITORY_URL
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd YOUR_PROJECT_FOLDER
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL shown in your terminal.
+
+## Deployment
+The project is deployed using Render.
+
+**Live URL:** https://transport-allocation-itzn.onrender.com/
+
+## Note
+This project is currently a frontend demonstration. It uses mock data and client-side state. A backend server, database, persistent storage, and real GPS tracking are not included in the current version.
+
+The login credentials are provided for demonstration purposes only.
